@@ -6,7 +6,7 @@
 
 ## 快速安装
 
-**WorkBuddy：** 下载本仓库 ZIP，在「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」选择包含 `SKILL.md` 的 `live-song-clips` 文件夹或其 ZIP。导入后在对话中输入“用直播唱歌切片处理这段直播，采用暖双色手写风格”。公开仓库地址也可直接分享给他人下载安装。
+**WorkBuddy：** 下载 [WorkBuddy 专用 ZIP](直播唱歌切片-大冰的小屋-WorkBuddy.zip)，在「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」选择这个 ZIP。它采用 WorkBuddy 要求的两级目录结构，内部技能标识为 `live-song-clips-luxingming-20261206-dabingdexiaowu`，展示名为“直播唱歌切片·大冰的小屋”。导入后在对话中输入“用直播唱歌切片处理这段直播，采用暖双色手写风格”。WorkBuddy 市场版本正在审核，审核通过后可直接在市场安装。
 
 **Codex / 兼容 Skills 的 Agent：** 将 `live-song-clips` 目录复制到本机 Skills 目录，重新载入后用自然语言调用。例如 Codex 默认路径为 `~/.codex/skills/live-song-clips/`。使用前确认宿主支持本地文件、命令执行和视频预览。
 
